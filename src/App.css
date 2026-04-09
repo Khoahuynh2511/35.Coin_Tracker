@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.gold-cursor-wrapper {
+  position: relative;
+}
+
+#gold-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border: 2px solid gold;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate3d(0, 0, 0);
+  transition: transform 0.08s ease-out, width 0.15s ease, height 0.15s ease;
+  mix-blend-mode: difference;
+}
+
+#gold-cursor.clicking {
+  width: 14px;
+  height: 14px;
+  border-width: 3px;
+}
